@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Aman Kumar Ranjan, AI and machine learning engineering">
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101b31"/><stop offset="1" stop-color="#102d39"/></linearGradient>
+<linearGradient id="accent"><stop stop-color="#55e6c1"/><stop offset="1" stop-color="#78aaff"/></linearGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#93bad4" stroke-opacity=".12"/></pattern>
+</defs>
+<rect width="1000" height="250" rx="18" fill="url(#bg)"/>
+<rect width="1000" height="250" rx="18" fill="url(#grid)"/>
+<g fill="none" stroke="url(#accent)" stroke-width="1.5" opacity=".75">
+<path d="M704 54L784 91 867 45 947 93M704 54L750 154 784 91 839 171 867 45 912 151 947 93M750 154L839 171 912 151 947 93M839 171L887 218 912 151M750 154L716 211 839 171"/>
+</g>
+<g fill="#67dfc9" stroke="#102637" stroke-width="3">
+<circle cx="704" cy="54" r="6"/><circle cx="784" cy="91" r="7"/><circle cx="867" cy="45" r="6"/><circle cx="947" cy="93" r="7"/><circle cx="750" cy="154" r="6"/><circle cx="839" cy="171" r="8"/><circle cx="912" cy="151" r="6"/><circle cx="887" cy="218" r="5"/><circle cx="716" cy="211" r="5"/>
+</g>
+<g font-family="Segoe UI,Arial,sans-serif">
+<text x="44" y="49" fill="#67dfc9" font-size="13" font-weight="700" letter-spacing="3">APPLIED INTELLIGENCE</text>
+<text x="42" y="111" fill="#f1f6ff" font-size="48" font-weight="700">Aman Kumar Ranjan</text>
+<text x="45" y="149" fill="#bad2e6" font-size="21">AI / ML Engineering · Data Science</text>
+<rect x="45" y="176" width="82" height="3" rx="1.5" fill="url(#accent)"/>
+<text x="45" y="210" fill="#a6bfd0" font-size="15" letter-spacing="1">RESEARCH  /  SYSTEMS  /  APPLICATIONS</text>
+</g></svg>
