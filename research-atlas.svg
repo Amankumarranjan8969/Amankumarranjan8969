@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-label="Research Atlas by Aman Kumar Ranjan, connecting atmosphere, groundwater, health and machines">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0b1220"/><stop offset="1" stop-color="#172d40"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#94a3b8" stroke-opacity=".10"/></pattern></defs>
+<rect width="960" height="300" rx="16" fill="url(#bg)"/><rect width="960" height="300" rx="16" fill="url(#grid)"/>
+<g font-family="Arial,sans-serif"><text x="38" y="45" fill="#67e8f9" font-size="14" font-weight="700" letter-spacing="3">RESEARCH ATLAS</text>
+<text x="36" y="105" fill="#f1f5f9" font-size="43" font-weight="700">Aman Kumar Ranjan</text>
+<text x="39" y="145" fill="#e2e8f0" font-size="21">Exploring the systems we cannot easily see.</text>
+<text x="39" y="258" fill="#cbd5e1" font-size="15" letter-spacing="1">APPLIED AI  /  RESEARCH  /  SOFTWARE</text></g>
+<g fill="none" stroke-width="2"><path stroke="#fbbf24" d="M40 193 Q60 163 80 193 T120 193 T160 193 T200 193 T240 193 T280 193"/>
+<path stroke="#22d3ee" d="M300 197 L328 176 354 190 382 169 410 187 443 174 468 187 M300 205 Q340 190 380 206 T468 203 M300 214 Q340 199 380 215 T468 212"/>
+<g stroke="#a78bfa"><ellipse cx="550" cy="194" rx="33" ry="27"/><ellipse cx="550" cy="194" rx="24" ry="19"/><path d="M550 168 Q534 180 550 194 T550 220"/></g>
+<path stroke="#2dd4bf" d="M626 196 H655 L665 178 674 213 684 169 697 204 710 188 720 196 H910"/></g>
+<g font-family="Arial,sans-serif" font-size="12" font-weight="700"><text x="40" y="235" fill="#fbbf24">ATMOSPHERE</text><text x="300" y="235" fill="#22d3ee">UNDERGROUND</text><text x="502" y="235" fill="#a78bfa">HUMAN HEALTH</text><text x="760" y="235" fill="#2dd4bf">MACHINES</text></g>
+</svg>
