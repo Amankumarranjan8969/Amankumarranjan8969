@@ -1,33 +1,35 @@
-# Aman Kumar Ranjan
+<div align="center">
 
-**AI & Machine Learning Engineer | Data Science | Applied AI**
+![Aman Kumar Ranjan — applied intelligence](./profile-banner.svg)
 
-I build machine learning systems, research prototypes, and interactive applications. My work spans environmental forecasting, computer vision, retrieval-augmented generation, and predictive maintenance.
+**AI & Machine Learning Engineering · Applied Research · Data Products**
 
-[Portfolio](https://github.com/Amankumarranjan8969/Portfolio_Aman) · [GitHub projects](https://github.com/Amankumarranjan8969?tab=repositories)
+[Portfolio](https://github.com/Amankumarranjan8969/Portfolio_Aman) &nbsp; · &nbsp; [Selected work](#selected-work) &nbsp; · &nbsp; [All repositories](https://github.com/Amankumarranjan8969?tab=repositories)
 
-## Featured projects
+</div>
 
-| Project | Focus |
+## Engineering focus
+
+I build end-to-end AI systems that connect data preparation, model evaluation and usable applications. My portfolio includes environmental forecasting, computer vision, retrieval-augmented systems and industrial diagnostics.
+
+| Area | Practice |
 | --- | --- |
-| [Brain Tumor Detection](https://github.com/Amankumarranjan8969/Brain-tumor-detection-) | Brain MRI classification dashboard and QNeuroNet research audit |
-| [NAYA PANI](https://github.com/Amankumarranjan8969/NAYA-PANI-GROUNDWATER-FORECASTING) | Groundwater forecasting and hydrological visualization |
-| [Groundwater RAG Forecast](https://github.com/Amankumarranjan8969/Groundwater-RAG-forecast) | Seasonal groundwater modeling and interactive analysis |
-| [Air Quality Research](https://github.com/Amankumarranjan8969/csir-cbri-air-quality) | Multi-model air quality forecasting and nowcasting |
+| Machine learning | Feature engineering, supervised learning, time-series modeling, evaluation |
+| Applied AI | Computer vision, language models, retrieval-augmented generation |
+| Delivery | Interactive dashboards, API-backed applications, reproducible experiments |
+| Tools | Python, PyTorch, TensorFlow, scikit-learn, Streamlit, FastAPI, React |
+
+## Selected work
+
+| Project | Engineering focus |
+| --- | --- |
+| [Brain Tumor Detection](https://github.com/Amankumarranjan8969/Brain-tumor-detection-) | MRI classification dashboard, attention visualization and quantum classifier research audit |
+| [NAYA PANI](https://github.com/Amankumarranjan8969/NAYA-PANI-GROUNDWATER-FORECASTING) | Groundwater forecasting and interactive hydrological visualization |
+| [Air Quality Research](https://github.com/Amankumarranjan8969/csir-cbri-air-quality) | Multi-model air quality forecasting and pollutant nowcasting |
 | [Bearing Fault Detection](https://github.com/Amankumarranjan8969/bearing-fault-detection) | Physics-informed fault diagnosis and predictive maintenance |
-| [Credit Card Fraud Detection](https://github.com/Amankumarranjan8969/credit_card_fraud_detection_models) | Classification of imbalanced transaction data |
-
-## Technical focus
-
-- **Machine learning** — Python, scikit-learn, PyTorch, TensorFlow
-- **Applied AI** — computer vision, language models, retrieval-augmented generation
-- **Applications** — Streamlit, FastAPI, React
-- **Research** — experiment design, model evaluation, time-series analysis
+| [Groundwater ML Dashboard](https://github.com/Amankumarranjan8969/Groundwater-RAG-forecast) | Seasonal modeling, diagnostics and scenario analysis |
+| [Fraud Detection](https://github.com/Amankumarranjan8969/credit_card_fraud_detection_models) | Classification workflows for imbalanced transaction data |
 
 ## GitHub activity
 
 ![Contribution graph](./contrib-heatmap.svg)
-
----
-
-Explore the repositories for implementation details, setup instructions, and evaluation notes.
